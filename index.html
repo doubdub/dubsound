@@ -4,6 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>DUB SOUND · Discography & Studio Archive</title>
+  <link rel="canonical" href="https://dubsound.kr/">
+  <link rel="alternate" hreflang="ko" href="https://dubsound.kr/">
+  <link rel="alternate" hreflang="en" href="https://dubsound.kr/en/">
+  <link rel="alternate" hreflang="x-default" href="https://dubsound.kr/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -391,6 +395,28 @@
       color: #e5e5e5;
     }
 
+    /* Language Switch */
+    .lang-switch {
+      margin-bottom: 6px;
+    }
+
+    .lang-switch a {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem;
+      letter-spacing: 0.12em;
+      color: #737373;
+      text-decoration: none;
+      border: 1px solid #262626;
+      padding: 2px 7px;
+      border-radius: 2px;
+      transition: color 0.2s, border-color 0.2s;
+    }
+
+    .lang-switch a:hover {
+      color: #ffffff;
+      border-color: #555555;
+    }
+
     /* Tablet */
     @media (max-width: 900px) {
       .featured-grid {
@@ -530,6 +556,7 @@
         <p>Sound Engineering & Production Studio · Guri / Seoul, Korea</p>
       </div>
       <div class="contact-meta">
+        <div class="lang-switch"><a href="/en/" hreflang="en">EN</a></div>
         <div class="engineer">Engineer 이주호 (Juho Lee)</div>
         <div><a href="mailto:contact@dubsound.kr">contact@dubsound.kr</a></div>
         <div class="social-links">
